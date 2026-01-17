@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #333
+}
+
+.notif-box {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 400px;
+    height: 220px;              /* FIXED HEIGHT */
+    overflow-y: auto;           /* SCROLLBAR APPEARS */
+}
+
+li {
+    margin-bottom: 8px;
+    list-style: none;
+    padding: 6px;
+    background-color: #e3f2fd
+    border-radius: 4px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
